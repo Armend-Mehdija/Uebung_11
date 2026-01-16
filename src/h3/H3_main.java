@@ -2,7 +2,7 @@ package h3;
 
 public class H3_main {
 	public static void main(String[] args) {
-		int[] array = {12, 11, 13, 5, 6, 7, 1, 2, 3, 100, 42, 17};
+		int[] array = {12, 54, 38, 49, 1};
 		System.out.println("unsortiert: ");
 		printArray(array);
 		
